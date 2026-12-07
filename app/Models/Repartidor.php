@@ -9,6 +9,8 @@ class Repartidor extends Model
 {
     use HasFactory;
 
+    protected $table = 'repartidores';
+
     protected $primaryKey = 'idRepartidor';
 
     protected $fillable = ['nombre', 'telefono', 'vehiculo', 'disponible'];

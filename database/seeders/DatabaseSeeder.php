@@ -64,5 +64,7 @@ class DatabaseSeeder extends Seeder
             ['idComercio' => $batido->idComercio, 'nombre' => 'Batido de asai', 'descripcion' => 'Con platano y miel', 'precio' => 18.00, 'disponible' => true, 'created_at' => now(), 'updated_at' => now()],
             ['idComercio' => $batido->idComercio, 'nombre' => 'Jugo de copoazu', 'descripcion' => null, 'precio' => 10.00, 'disponible' => true, 'created_at' => now(), 'updated_at' => now()],
         ]);
+
+        $this->call(PedidoSeeder::class);
     }
 }
